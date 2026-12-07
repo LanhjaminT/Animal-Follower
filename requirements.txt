@@ -1,0 +1,8 @@
+# Python packages for the robot (run inside the ~/edgeai virtual environment on the Jetson).
+# PyTorch + torchvision: install NVIDIA's Jetson build first (see README > Installation),
+# do NOT pip-install the generic PC wheels.
+ultralytics        # YOLO11 inference and TensorRT export
+numpy
+opencv-python      # or use the system OpenCV (python3-opencv) with --system-site-packages
+Jetson.GPIO        # motor driver pins
+# ROS 2 (rclpy, sensor_msgs, geometry_msgs, std_msgs, std_srvs, rcl_interfaces) comes from apt: ros-<distro>-ros-base
