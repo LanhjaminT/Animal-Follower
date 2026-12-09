@@ -94,7 +94,7 @@ Full demo video: https://youtu.be/G8mhksdHAiU
 | Camera | Logitech USB webcam, run at 320×240, 30 FPS |
 | Motor driver | L298N dual H-bridge |
 | Motors | Two TT DC gear motors, differential drive |
-| Chassis, battery and power bank | TBD |
+| Chassis, battery and power bank | 10000 mAh / 3.85 V / 38.5 Wh |
 | Test targets | Printed animal pictures on stands |
 
 **Wiring** (Jetson 40-pin header, BOARD numbering, from `robot_lib.py`)
