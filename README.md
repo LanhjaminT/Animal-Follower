@@ -107,16 +107,16 @@ Motor power comes from the battery pack through the L298N; the grounds of the ba
 
 | Library / Framework | Version | Purpose in this project |
 |---|---|---|
-| JetPack (L4T) / Ubuntu | JetPack 7, Ubuntu 24.04 (L4T release: TBD) | Jetson OS, CUDA, cuDNN, TensorRT |
+| JetPack (L4T) / Ubuntu | JetPack 7, Ubuntu 24.04 (L4T release:39.2.2 ) | Jetson OS, CUDA, cuDNN, TensorRT |
 | ROS 2 | Jazzy <!-- CONFIRM distro --> | Node communication (`rclpy`) |
-| Python | TBD | All code |
-| PyTorch / torchvision | TBD (NVIDIA Jetson build) | Model loading and engine export |
-| Ultralytics | TBD | YOLO11s inference, training, TensorRT export |
-| TensorRT | TBD | FP16 engine for 30 FPS inference |
-| OpenCV | TBD | Camera capture, drawing, JPEG streaming |
-| NumPy | TBD | Array handling |
-| Jetson.GPIO | TBD | Motor driver pins |
-| busybox | TBD | Pin-mux setup in `run.sh` (`devmem`) |
+| Python | 3.15.3 | All code |
+| PyTorch / torchvision | 2.15.0+cu132 (NVIDIA Jetson build) | Model loading and engine export |
+| Ultralytics | 8.4.231 | YOLO11s inference, training, TensorRT export |
+| TensorRT | 11.4.1 | FP16 engine for 30 FPS inference |
+| OpenCV | 5.1.0 | Camera capture, drawing, JPEG streaming |
+| NumPy | 2.5.5 | Array handling |
+| Jetson.GPIO | 2.1.13 | Motor driver pins |
+| busybox | 1.38.0 | Pin-mux setup in `run.sh` (`devmem`) |
 | Training only: Ultralytics, pandas, ijson, Pillow, PyYAML, Matplotlib | TBD | Dataset build and training on UVM VACC |
 
 Machine-readable dependencies: [`requirements.txt`](requirements.txt) (robot) and [`training/requirements-vacc.txt`](training/requirements-vacc.txt) (training).
