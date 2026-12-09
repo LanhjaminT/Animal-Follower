@@ -59,9 +59,11 @@ Instructor: Dr. Alireza Fath.
 ## 2. Demo
 
 ![Bird's-eye view of the robot searching, driving to and stopping at an animal card](docs/media/birdseye_tracking.gif.gif)
+
 *Bird's-eye view: the robot searches, drives to the animal card and stops.*
 
 ![Live-view screenshot with detection box, confidence, state and FPS](docs/media/8081.png)
+
 *Live view at port 8081: detection box with species and confidence, robot state, and FPS.*
 
 Full demo video: https://youtu.be/G8mhksdHAiU
@@ -69,6 +71,7 @@ Full demo video: https://youtu.be/G8mhksdHAiU
 ## 3. System architecture
 
 ![Architecture diagram](docs/media/architecture.png)
+
 *Data flow: webcam → camera_node → follow_node (YOLO11s on TensorRT + state machine) → motor_node → L298N → motors.*
 
 | ROS 2 node | Role | Subscribes | Publishes |
