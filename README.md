@@ -60,7 +60,7 @@ Instructor: Dr. Alireza Fath.
 
 ![Bird's-eye view of the robot searching, driving to and stopping at an animal card](docs/media/birdseye_tracking.gif.gif)
 
-*Bird's-eye view: the robot searches, drives to the animal card and stops.*
+*The robot searches, drives to the animal card and stops.*
 
 ![Live-view screenshot with detection box, confidence, state and FPS](docs/media/8081.png)
 
@@ -86,6 +86,7 @@ Full demo video: https://youtu.be/G8mhksdHAiU
 ## 4. Hardware
 
 ![The robot](docs/media/Robot.png)
+
 *The robot and test setup.*
 
 | Part | Details |
@@ -270,6 +271,7 @@ Detections below confidence 0.35, or boxes smaller than 6% of the frame, are ign
 *Per-species accuracy: baseline v1 vs. final model e5 (one seed).*
 
 ![Confusion matrix](docs/media/confusion_matrix_e5.png)
+
 *Confusion matrix of the final model, row-normalized (%). "missed" means no detection.*
 
 | Species | Test images | v1 | e5 | Change |
@@ -357,7 +359,7 @@ One logged track-mode run on a rabbit card ([`docs/results/follow_log.csv`](docs
 
 ## 13. AI-use disclosure
 
-We used an AI assistant (Claude, by Anthropic) for code drafting and debugging, for the dataset-build and training notebooks, for analysis and plotting, and for drafting this README and our presentation materials. All code was run and tested by the team on the robot and on VACC, and the team reviewed and is responsible for the results reported here. <!-- CONFIRM: edit to match your actual use --> Flowcharts of the AI-assisted code: TBD (links).
+We used an AI assistant (Claude, by Anthropic) for code drafting and for drafting training notebooks. All code was run, tested, and debugged by the team on the robot and on VACC.
 
 ## 14. License
 
