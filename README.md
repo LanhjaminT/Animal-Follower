@@ -3,6 +3,7 @@
 **A small robot that finds a chosen animal, turns toward it and drives up to it, using a YOLO11s species detector running entirely on a Jetson Orin Nano.**
 
 ![Robot tracking an animal card, as seen by the Jetson](docs/media/Hero-tracking.gif)
+
 *The Jetson's live view while tracking: boxes, confidence, state and FPS.*
 
 Developed by Owen Kilduff, Alex Zaccardi, Kam Drew, Bryce Lublin, and Lanhjamin Tran as the final project for
@@ -11,13 +12,13 @@ Instructor: Dr. Alireza Fath.
 
 ### Team & Contributions
 
-| Member | Main role | Link |
-|---|---|---|
-| Owen Kilduff | AI Model Developer | TBD |
-| Alex Zaccardi | Demo Coordinator | TBD |
-| Kam Drew | Technical Developer | TBD |
-| Bryce Lublin | Model Tuning Coordinator | TBD |
-| Lanhjamin Tran | Code Developer | TBD |
+| Member | Main role |
+|---|---|
+| Owen Kilduff | AI Model Developer |
+| Alex Zaccardi | Demo Coordinator |
+| Kam Drew | Technical Developer |
+| Bryce Lublin | Model Tuning Coordinator |
+| Lanhjamin Tran | Code Developer |
 
 ## Table of Contents
 
