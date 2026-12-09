@@ -13,11 +13,11 @@ Instructor: Dr. Alireza Fath.
 
 | Member | Main role | Link |
 |---|---|---|
-| Owen Kilduff | TBD | TBD |
-| Alex Zaccardi | TBD | TBD |
-| Kam Drew | TBD | TBD |
-| Bryce Lublin | TBD | TBD |
-| Lanhjamin Tran | TBD | TBD |
+| Owen Kilduff | AI Model Developer | TBD |
+| Alex Zaccardi | Demo Coordinator | TBD |
+| Kam Drew | Technical Developer | TBD |
+| Bryce Lublin | Model Tuning Coordinator | TBD |
+| Lanhjamin Tran | Code Developer | TBD |
 
 ## Table of Contents
 
