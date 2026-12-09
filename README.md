@@ -63,7 +63,7 @@ Instructor: Dr. Alireza Fath.
 ![Live-view screenshot with detection box, confidence, state and FPS](docs/media/live_view_screenshot.png)
 *Live view at port 8081: detection box with species and confidence, robot state, and FPS.*
 
-Full demo video: **TBD** (YouTube unlisted link).
+Full demo video: https://youtu.be/G8mhksdHAiU
 
 ## 3. System architecture
 
