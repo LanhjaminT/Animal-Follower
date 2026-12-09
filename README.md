@@ -60,7 +60,7 @@ Instructor: Dr. Alireza Fath.
 ![Bird's-eye view of the robot searching, driving to and stopping at an animal card](docs/media/birdseye_tracking.gif.gif)
 *Bird's-eye view: the robot searches, drives to the animal card and stops.*
 
-![Live-view screenshot with detection box, confidence, state and FPS](docs/media/live_view_screenshot.png)
+![Live-view screenshot with detection box, confidence, state and FPS](docs/media/8081.png)
 *Live view at port 8081: detection box with species and confidence, robot state, and FPS.*
 
 Full demo video: https://youtu.be/G8mhksdHAiU
