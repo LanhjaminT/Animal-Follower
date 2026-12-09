@@ -81,7 +81,7 @@ Full demo video: https://youtu.be/G8mhksdHAiU
 
 ## 4. Hardware
 
-![The robot](docs/media/robot_photo.jpg)
+![The robot](docs/media/Robot.png)
 *The robot and test setup.*
 
 | Part | Details |
