@@ -1,0 +1,11 @@
+species,hit_rate_pct_at_5ft
+rabbit,100
+raccoon,100
+coyote,100
+bobcat,90
+dog,90
+opossum,80
+bird,70
+skunk,50
+cat,0
+squirrel,0
