@@ -117,7 +117,7 @@ Motor power comes from the battery pack through the L298N; the grounds of the ba
 | NumPy | 2.5.5 | Array handling |
 | Jetson.GPIO | 2.1.13 | Motor driver pins |
 | busybox | 1.38.0 | Pin-mux setup in `run.sh` (`devmem`) |
-| Training only: Ultralytics, pandas, ijson, Pillow, PyYAML, Matplotlib | TBD | Dataset build and training on UVM VACC |
+| Training only: Ultralytics, pandas, ijson, Pillow, PyYAML, Matplotlib | Ultralytics 8.4.231, pandas 3.1.2, ijson 3.6.0, Pillow 13.0.0, PyYAML 6.0.4, Matplotlib 3.11.2 | Dataset build and training on UVM VACC |
 
 Machine-readable dependencies: [`requirements.txt`](requirements.txt) (robot) and [`training/requirements-vacc.txt`](training/requirements-vacc.txt) (training).
 
