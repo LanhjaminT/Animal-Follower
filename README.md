@@ -101,7 +101,7 @@ Full demo video: https://youtu.be/G8mhksdHAiU
 | IN1 | 31 | | IN3 | 15 |
 | IN2 | 37 | | IN4 | 33 |
 
-Motor power comes from the battery pack through the L298N; the grounds of the battery, L298N and Jetson must be connected. CAD and 3D-print files: TBD.
+Motor power comes from the battery pack through the L298N; the grounds of the battery, L298N and Jetson must be connected. CAD and 3D-print files:[Link Text](./path/to/folder)
 
 ## 5. Software & libraries
 
